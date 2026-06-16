@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - Smart Vita</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- DataTables Bootstrap 5 Integration CSS -->
+  <link href="https://cdn.datatables.net/1.13.5/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" id="nav-brand">
+        <img src="img/logo.png" alt="Smart Vita Logo" height="40" class="d-inline-block align-top me-2" onerror="this.src='https://placehold.co/40x40/0f9f90/ffffff?text=SV'">
+        Smart <span>Vita</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="navbar-toggle-btn">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html" id="nav-home">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="servicios.html" id="nav-services">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="detalle.html" id="nav-detail">Detalle</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ubicacion.html" id="nav-location">Ubicación</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html" id="nav-contact">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner Section -->
+  <div class="bg-light py-5 mb-5 border-bottom">
+    <div class="container text-center py-3">
+      <span class="section-tag" id="services-tag">Funcionalidades</span>
+      <h1 class="display-5 fw-bold" id="services-heading">Servicios y Funciones</h1>
+      <p class="lead text-muted max-width-600 mx-auto" id="services-desc">
+        Explora las herramientas digitales diseñadas para acompañar y fortalecer la salud de las familias salvadoreñas.
+      </p>
+    </div>
+  </div>
+
+  <!-- Services Grid -->
+  <main class="py-2">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- Control de bienestar -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+            <img src="img/control_bienestar.jpg" class="card-img-top" alt="Control de Bienestar" style="height: 220px; object-fit: cover;" onerror="this.src='https://placehold.co/400x250/0f9f90/ffffff?text=Control+de+Bienestar'">
+            <div class="card-body p-4 d-flex flex-column">
+              <h3 class="h4 card-title fw-bold">Control de Bienestar</h3>
+              <p class="card-text text-muted flex-grow-1">
+                Monitorea hábitos diarios como el consumo de agua, horas de sueño, actividad física y estado de ánimo general de la familia.
+              </p>
+              <a href="detalle.html" class="btn btn-primary-custom mt-3 w-100" id="btn-service-1">Ver Detalles</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Información saludable -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+            <img src="img/informacion_saludable.jpg" class="card-img-top" alt="Información Saludable" style="height: 220px; object-fit: cover;" onerror="this.src='https://placehold.co/400x250/011627/ffffff?text=Informacion+Saludable'">
+            <div class="card-body p-4 d-flex flex-column">
+              <h3 class="h4 card-title fw-bold">Información Saludable</h3>
+              <p class="card-text text-muted flex-grow-1">
+                Artículos, consejos médicos preventivos y guías de alimentación saludable adecuadas al contexto de los hogares en El Salvador.
+              </p>
+              <a href="detalle.html" class="btn btn-primary-custom mt-3 w-100" id="btn-service-2">Ver Detalles</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Herramientas digitales -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+            <img src="img/herramientas_digitales.jpg" class="card-img-top" alt="Herramientas Digitales" style="height: 220px; object-fit: cover;" onerror="this.src='https://placehold.co/400x250/ff9f1c/ffffff?text=Herramientas+Digitales'">
+            <div class="card-body p-4 d-flex flex-column">
+              <h3 class="h4 card-title fw-bold">Herramientas Digitales</h3>
+              <p class="card-text text-muted flex-grow-1">
+                Utilidades como recordatorios de vacunas, calculadoras de bienestar nutricional y directorios locales interactivos.
+              </p>
+              <a href="detalle.html" class="btn btn-primary-custom mt-3 w-100" id="btn-service-3">Ver Detalles</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Data Table (DT) -->
+      <div class="my-5 pt-4">
+        <div class="section-header text-center">
+          <span class="section-tag" id="table-tag">Tabla de Beneficios y Funciones</span>
+          <h2 id="table-title">Detalle de Funcionalidades Propuestas</h2>
+          <p class="text-muted">Busca, ordena y filtra los beneficios que Smart Vita ofrece para el desarrollo de la salud familiar.</p>
+        </div>
+
+        <div class="table-responsive-wrapper">
+          <table id="beneficiosTable" class="table table-striped table-hover w-100">
+            <thead>
+              <tr>
+                <th>Código</th>
+                <th>Función / Beneficio</th>
+                <th>Descripción Detallada</th>
+                <th>Categoría</th>
+                <th>Prioridad</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SV-01</td>
+                <td>Registro de Vacunación</td>
+                <td>Agenda y recordatorio digital para controlar el esquema de vacunas nacional de los hijos.</td>
+                <td>Prevención</td>
+                <td>Alta</td>
+              </tr>
+              <tr>
+                <td>SV-02</td>
+                <td>Directorio de Clínicas</td>
+                <td>Buscador geolocalizado de centros asistenciales de salud públicos y privados de El Salvador.</td>
+                <td>Ubicación</td>
+                <td>Alta</td>
+              </tr>
+              <tr>
+                <td>SV-03</td>
+                <td>Alertas Epidemiológicas</td>
+                <td>Notificaciones en tiempo real sobre brotes de dengue, zika y medidas de higiene preventivas.</td>
+                <td>Información</td>
+                <td>Media</td>
+              </tr>
+              <tr>
+                <td>SV-04</td>
+                <td>Calculadora IMC Familiar</td>
+                <td>Herramienta interactiva para calcular el Índice de Masa Corporal y dar recomendaciones nutricionales.</td>
+                <td>Herramienta</td>
+                <td>Media</td>
+              </tr>
+              <tr>
+                <td>SV-05</td>
+                <td>Recetario Saludable Local</td>
+                <td>Guía de platillos saludables preparados con ingredientes accesibles y de temporada en El Salvador.</td>
+                <td>Nutrición</td>
+                <td>Baja</td>
+              </tr>
+              <tr>
+                <td>SV-06</td>
+                <td>Seguimiento de Hidratación</td>
+                <td>Contador digital diario de consumo de agua potable con metas personalizadas por edad.</td>
+                <td>Control</td>
+                <td>Media</td>
+              </tr>
+              <tr>
+                <td>SV-07</td>
+                <td>Monitoreo de Actividad</td>
+                <td>Registro de minutos activos al día para combatir el sedentarismo en niños y adultos.</td>
+                <td>Control</td>
+                <td>Baja</td>
+              </tr>
+              <tr>
+                <td>SV-08</td>
+                <td>Contacto de Emergencia</td>
+                <td>Acceso directo con un clic a números de Cruz Roja, Bomberos, Policía y emergencias del ISSS.</td>
+                <td>Ubicación</td>
+                <td>Alta</td>
+              </tr>
+              <tr>
+                <td>SV-09</td>
+                <td>Consejos de Salud Mental</td>
+                <td>Ejercicios guiados de respiración y hábitos para reducir el estrés laboral y familiar cotidiano.</td>
+                <td>Información</td>
+                <td>Media</td>
+              </tr>
+              <tr>
+                <td>SV-10</td>
+                <td>Historial Médico Portable</td>
+                <td>Ficha digital donde consolidar alergias, tipo de sangre y contactos en caso de incidentes.</td>
+                <td>Herramienta</td>
+                <td>Alta</td>
+              </tr>
+              <tr>
+                <td>SV-11</td>
+                <td>Monitoreo del Sueño</td>
+                <td>Gráficos interactivos de horas descansadas para concientizar sobre la importancia del sueño.</td>
+                <td>Control</td>
+                <td>Baja</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h5 class="navbar-brand text-white mb-3">Smart <span>Vita</span></h5>
+          <p class="text-white-50">Promoviendo la salud y el bienestar familiar mediante el uso de tecnologías web interactivas y accesibles.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="fs-5"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Navegación</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="d-block py-1">Inicio</a></li>
+            <li><a href="servicios.html" class="d-block py-1">Servicios</a></li>
+            <li><a href="detalle.html" class="d-block py-1">Detalle</a></li>
+            <li><a href="ubicacion.html" class="d-block py-1">Ubicación</a></li>
+            <li><a href="contacto.html" class="d-block py-1">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Contacto</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-2"><i class="fa-solid fa-location-dot me-2 text-primary"></i> San Salvador, El Salvador</li>
+            <li class="mb-2"><i class="fa-solid fa-phone me-2 text-primary"></i> +503 2200-0000</li>
+            <li class="mb-2"><i class="fa-solid fa-envelope me-2 text-primary"></i> info@smartvita.gob.sv</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Boletín de Lanzamiento</h5>
+          <p class="text-white-50">Suscríbete para conocer los próximos avances tecnológicos del proyecto.</p>
+          <form class="input-group" id="newsletter-form">
+            <input type="email" class="form-control form-control-custom" placeholder="Tu correo electrónico" aria-label="Email" required>
+            <button class="btn btn-primary-custom" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-white-50">
+        <p class="mb-0">&copy; 2026 Smart Vita. Desarrollado con Bootstrap 5 para el bienestar de la población salvadoreña.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <!-- DataTables JS & Bootstrap integration JS -->
+  <script src="https://cdn.datatables.net/1.13.5/js/jquery.dataTables.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.5/js/dataTables.bootstrap5.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>

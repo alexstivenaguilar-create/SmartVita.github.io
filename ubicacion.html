@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubicación del Proyecto - Smart Vita</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Leaflet CSS for Interactive Maps -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" id="nav-brand">
+        <img src="img/logo.png" alt="Smart Vita Logo" height="40" class="d-inline-block align-top me-2" onerror="this.src='https://placehold.co/40x40/0f9f90/ffffff?text=SV'">
+        Smart <span>Vita</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="navbar-toggle-btn">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html" id="nav-home">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html" id="nav-services">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="detalle.html" id="nav-detail">Detalle</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="ubicacion.html" id="nav-location">Ubicación</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html" id="nav-contact">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner Section -->
+  <div class="bg-light py-5 mb-5 border-bottom">
+    <div class="container text-center py-3">
+      <span class="section-tag" id="location-tag">Ubicación y Entorno</span>
+      <h1 class="display-5 fw-bold" id="location-heading">¿Dónde se desarrolla el proyecto?</h1>
+      <p class="lead text-muted max-width-600 mx-auto" id="location-desc">
+        Consulta el punto de referencia de nuestra iniciativa de salud tecnológica y los detalles de contacto institucional.
+      </p>
+    </div>
+  </div>
+
+  <!-- Map and Details Content -->
+  <main class="py-2">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Contact & Location Card Info -->
+        <div class="col-lg-5">
+          <div class="card border-0 shadow-sm p-4 rounded-4 bg-light mb-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="section-tag mb-3">Información Institucional</span>
+              <h2 class="fw-bold mb-4">Smart Vita</h2>
+              
+              <div class="d-flex align-items-start mb-4">
+                <div class="bg-white p-3 rounded-3 shadow-sm text-primary me-3">
+                  <i class="fa-solid fa-location-dot fs-4"></i>
+                </div>
+                <div>
+                  <h5 class="fw-bold mb-1">Dirección del Proyecto</h5>
+                  <p class="text-muted mb-0">Instituto Tecnológico de El Salvador, Alameda Franklin Delano Roosevelt, San Salvador, El Salvador.</p>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start mb-4">
+                <div class="bg-white p-3 rounded-3 shadow-sm text-primary me-3">
+                  <i class="fa-solid fa-phone fs-4"></i>
+                </div>
+                <div>
+                  <h5 class="fw-bold mb-1">Teléfono de Atención</h5>
+                  <p class="text-muted mb-0">+503 2200-0000</p>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start mb-4">
+                <div class="bg-white p-3 rounded-3 shadow-sm text-primary me-3">
+                  <i class="fa-solid fa-envelope fs-4"></i>
+                </div>
+                <div>
+                  <h5 class="fw-bold mb-1">Correo Electrónico</h5>
+                  <p class="text-muted mb-0">soporte@smartvita.gob.sv</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-3 bg-white rounded-3 border-start border-warning border-4 mt-3">
+              <p class="small text-muted mb-0">
+                <i class="fa-solid fa-circle-info me-1 text-warning"></i> 
+                Las consultas sobre el plan piloto de salud familiar serán atendidas en horario de Lunes a Viernes de 8:00 AM a 4:00 PM.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leaflet Map Wrapper -->
+        <div class="col-lg-7">
+          <div class="card border-0 shadow-sm p-2 rounded-4 bg-light h-100">
+            <div id="map" class="map-container w-100 h-100" style="min-height: 450px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h5 class="navbar-brand text-white mb-3">Smart <span>Vita</span></h5>
+          <p class="text-white-50">Promoviendo la salud y el bienestar familiar mediante el uso de tecnologías web interactivas y accesibles.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="fs-5"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Navegación</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="d-block py-1">Inicio</a></li>
+            <li><a href="servicios.html" class="d-block py-1">Servicios</a></li>
+            <li><a href="detalle.html" class="d-block py-1">Detalle</a></li>
+            <li><a href="ubicacion.html" class="d-block py-1">Ubicación</a></li>
+            <li><a href="contacto.html" class="d-block py-1">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Contacto</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-2"><i class="fa-solid fa-location-dot me-2 text-primary"></i> San Salvador, El Salvador</li>
+            <li class="mb-2"><i class="fa-solid fa-phone me-2 text-primary"></i> +503 2200-0000</li>
+            <li class="mb-2"><i class="fa-solid fa-envelope me-2 text-primary"></i> info@smartvita.gob.sv</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Boletín de Lanzamiento</h5>
+          <p class="text-white-50">Suscríbete para conocer los próximos avances tecnológicos del proyecto.</p>
+          <form class="input-group" id="newsletter-form">
+            <input type="email" class="form-control form-control-custom" placeholder="Tu correo electrónico" aria-label="Email" required>
+            <button class="btn btn-primary-custom" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-white-50">
+        <p class="mb-0">&copy; 2026 Smart Vita. Desarrollado con Bootstrap 5 para el bienestar de la población salvadoreña.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <!-- Leaflet JS for Interactive Maps -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>

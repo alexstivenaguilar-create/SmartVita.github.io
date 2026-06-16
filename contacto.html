@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Smart Vita</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" id="nav-brand">
+        <img src="img/logo.png" alt="Smart Vita Logo" height="40" class="d-inline-block align-top me-2" onerror="this.src='https://placehold.co/40x40/0f9f90/ffffff?text=SV'">
+        Smart <span>Vita</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="navbar-toggle-btn">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html" id="nav-home">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html" id="nav-services">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="detalle.html" id="nav-detail">Detalle</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ubicacion.html" id="nav-location">Ubicación</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contacto.html" id="nav-contact">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner Section -->
+  <div class="bg-light py-5 mb-5 border-bottom">
+    <div class="container text-center py-3">
+      <span class="section-tag" id="contact-tag">Contacto</span>
+      <h1 class="display-5 fw-bold" id="contact-heading">Ponte en contacto con nosotros</h1>
+      <p class="lead text-muted max-width-600 mx-auto" id="contact-desc">
+        ¿Tienes dudas sobre Smart Vita o te gustaría colaborar con el proyecto de salud familiar? Escríbenos.
+      </p>
+    </div>
+  </div>
+
+  <!-- Contact Form Content -->
+  <main class="py-2">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          
+          <!-- Success Message Alert (hidden by default) -->
+          <div class="alert alert-success alert-dismissible fade show d-none mb-4" role="alert" id="success-alert">
+            <div class="d-flex align-items-center">
+              <i class="fa-solid fa-circle-check fs-4 me-3"></i>
+              <div>
+                <strong class="d-block">¡Mensaje enviado correctamente!</strong>
+                Agradecemos tu interés. Nos comunicaremos contigo a la brevedad posible.
+              </div>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+          </div>
+
+          <!-- Contact Card Wrap -->
+          <div class="card border-0 shadow-sm p-4 p-md-5 rounded-4 bg-light">
+            <h3 class="fw-bold mb-4" id="form-heading"><i class="fa-solid fa-envelope-open-text text-primary me-2"></i> Formulario de Mensaje</h3>
+            
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                
+                <!-- Nombre -->
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label fw-semibold">Nombre Completo</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-white border-end-0"><i class="fa-solid fa-user text-muted"></i></span>
+                    <input type="text" class="form-control form-control-custom border-start-0" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                    <div class="invalid-feedback">
+                      Por favor, introduce tu nombre completo.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Correo -->
+                <div class="col-md-6">
+                  <label for="correo" class="form-label fw-semibold">Correo Electrónico</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-white border-end-0"><i class="fa-solid fa-envelope text-muted"></i></span>
+                    <input type="email" class="form-control form-control-custom border-start-0" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                    <div class="invalid-feedback">
+                      Por favor, introduce un correo electrónico válido.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Teléfono -->
+                <div class="col-md-6">
+                  <label for="telefono" class="form-label fw-semibold">Teléfono</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-white border-end-0"><i class="fa-solid fa-phone text-muted"></i></span>
+                    <input type="tel" class="form-control form-control-custom border-start-0" id="telefono" name="telefono" placeholder="Ej. 7000-0000" pattern="[267][0-9]{3}-?[0-9]{4}" required>
+                    <div class="invalid-feedback">
+                      Por favor, ingresa un teléfono salvadoreño válido (8 dígitos, ej. 2200-0000 o 7000-0000).
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tipo de consulta -->
+                <div class="col-md-6">
+                  <label for="consulta" class="form-label fw-semibold">Tipo de Consulta</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-white border-end-0"><i class="fa-solid fa-circle-question text-muted"></i></span>
+                    <select class="form-select form-control-custom border-start-0" id="consulta" name="consulta" required>
+                      <option value="" disabled selected>Selecciona una opción...</option>
+                      <option value="informacion">Información General</option>
+                      <option value="colaboracion">Alianza / Colaboración</option>
+                      <option value="soporte">Soporte Técnico</option>
+                      <option value="sugerencia">Sugerencias del Proyecto</option>
+                    </select>
+                    <div class="invalid-feedback">
+                      Por favor, selecciona el tipo de consulta.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mensaje -->
+                <div class="col-12">
+                  <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                  <textarea class="form-control form-control-custom" id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                  <div class="invalid-feedback">
+                    Por favor, escribe un mensaje detallando tu consulta.
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-12 text-end mt-4">
+                  <button type="submit" class="btn btn-primary-custom px-5 py-3" id="submitBtn">
+                    <i class="fa-solid fa-paper-plane me-2"></i> Enviar Mensaje
+                  </button>
+                </div>
+
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h5 class="navbar-brand text-white mb-3">Smart <span>Vita</span></h5>
+          <p class="text-white-50">Promoviendo la salud y el bienestar familiar mediante el uso de tecnologías web interactivas y accesibles.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="fs-5"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Navegación</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="d-block py-1">Inicio</a></li>
+            <li><a href="servicios.html" class="d-block py-1">Servicios</a></li>
+            <li><a href="detalle.html" class="d-block py-1">Detalle</a></li>
+            <li><a href="ubicacion.html" class="d-block py-1">Ubicación</a></li>
+            <li><a href="contacto.html" class="d-block py-1">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Contacto</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-2"><i class="fa-solid fa-location-dot me-2 text-primary"></i> San Salvador, El Salvador</li>
+            <li class="mb-2"><i class="fa-solid fa-phone me-2 text-primary"></i> +503 2200-0000</li>
+            <li class="mb-2"><i class="fa-solid fa-envelope me-2 text-primary"></i> info@smartvita.gob.sv</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Boletín de Lanzamiento</h5>
+          <p class="text-white-50">Suscríbete para conocer los próximos avances tecnológicos del proyecto.</p>
+          <form class="input-group" id="newsletter-form">
+            <input type="email" class="form-control form-control-custom" placeholder="Tu correo electrónico" aria-label="Email" required>
+            <button class="btn btn-primary-custom" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-white-50">
+        <p class="mb-0">&copy; 2026 Smart Vita. Desarrollado con Bootstrap 5 para el bienestar de la población salvadoreña.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>

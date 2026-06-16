@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Vita - Bienestar Familiar y Salud Tecnológica</title>
+  <meta name="description" content="Smart Vita es una propuesta tecnológica enfocada en el bienestar y la salud de las familias salvadoreñas mediante herramientas digitales e información organizada.">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" id="nav-brand">
+        <img src="img/logo.png" alt="Smart Vita Logo" height="40" class="d-inline-block align-top me-2" onerror="this.src='https://placehold.co/40x40/0f9f90/ffffff?text=SV'">
+        Smart <span>Vita</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="navbar-toggle-btn">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html" id="nav-home">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html" id="nav-services">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="detalle.html" id="nav-detail">Detalle</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ubicacion.html" id="nav-location">Ubicación</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html" id="nav-contact">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-content">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-5 mb-lg-0">
+          <span class="section-tag" id="hero-tag">Propuesta Tecnológica</span>
+          <h1 class="hero-title" id="hero-heading">Tecnología para el <span>bienestar de tu familia</span></h1>
+          <p class="lead text-muted mb-4" id="hero-desc">
+            Smart Vita es la plataforma web promotora de la salud familiar en El Salvador. Creamos puentes digitales para informar, educar y organizar el cuidado diario de tus seres queridos.
+          </p>
+          <div class="d-flex gap-3">
+            <a href="detalle.html" class="btn btn-primary-custom" id="hero-cta-btn">Conocer más</a>
+            <a href="servicios.html" class="btn btn-outline-custom" id="hero-secondary-btn">Ver Funciones</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="img/imagenes.jpg" alt="Salud y Bienestar Familiar" class="img-fluid rounded-4 shadow-lg" onerror="this.src='https://placehold.co/600x400/0f9f90/ffffff?text=Smart+Vita+Salud'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content & Carousel -->
+  <main class="py-5">
+    <div class="container">
+      
+      <!-- Section Header -->
+      <div class="section-header text-center">
+        <span class="section-tag" id="carousel-section-tag">Galería de Bienestar</span>
+        <h2 id="carousel-section-title">Iniciativas de Salud Familiar</h2>
+        <p class="text-muted">Visualiza el impacto de la tecnología aplicada al bienestar diario y el acompañamiento de salud.</p>
+      </div>
+
+      <!-- Carousel -->
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-10">
+          <div id="healthCarousel" class="carousel slide carousel-custom" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#healthCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#healthCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#healthCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="img/carrusel1.jpg" class="d-block w-100" alt="Monitoreo de Bienestar" style="height: 450px; object-fit: cover;" onerror="this.src='https://placehold.co/1200x500/011627/ffffff?text=Monitoreo+de+Bienestar+Familiar'">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Monitoreo Inteligente</h5>
+                  <p>Mantén un registro de los signos de bienestar y hábitos saludables de los miembros de tu familia.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/carrusel2.jpg" class="d-block w-100" alt="Información de Clínicas" style="height: 450px; object-fit: cover;" onerror="this.src='https://placehold.co/1200x500/0f9f90/ffffff?text=Centros+de+Salud+El+Salvador'">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Acceso a Directorios</h5>
+                  <p>Encuentra de forma rápida y sencilla los centros de atención médica más cercanos en El Salvador.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/carrusel3.jpg" class="d-block w-100" alt="Consejos Médicos y Vacunas" style="height: 450px; object-fit: cover;" onerror="this.src='https://placehold.co/1200x500/ff9f1c/ffffff?text=Consejos+de+Salud+y+Prevencion'">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Consejos de Prevención</h5>
+                  <p>Accede a recomendaciones oportunas validadas por profesionales de la salud para toda tu familia.</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#healthCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#healthCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Informative Cards -->
+      <div class="row g-4 mt-4">
+        <div class="col-md-4">
+          <div class="feature-card" id="feature-1">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3>Salud Preventiva</h3>
+            <p class="text-muted">Promovemos el chequeo oportuno y el seguimiento de hábitos diarios para evitar complicaciones de salud.</p>
+            <a href="servicios.html" class="text-primary fw-semibold text-decoration-none">Ver más <i class="fa-solid fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card" id="feature-2">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-circle-info"></i>
+            </div>
+            <h3>Información Clara</h3>
+            <p class="text-muted">Centralizamos datos de salud y guías prácticas en formatos sencillos, ideales para el uso en hogares salvadoreños.</p>
+            <a href="servicios.html" class="text-primary fw-semibold text-decoration-none">Ver más <i class="fa-solid fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card" id="feature-3">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <h3>Fácil Acceso</h3>
+            <p class="text-muted">Diseñado para ser completamente adaptable y de navegación fluida desde cualquier dispositivo móvil.</p>
+            <a href="servicios.html" class="text-primary fw-semibold text-decoration-none">Ver más <i class="fa-solid fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Brand Identity Section -->
+  <section class="identity-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag" id="identity-section-tag">Identidad de la Marca</span>
+        <h2 id="identity-section-title">El Corazón de Smart Vita</h2>
+        <p class="text-muted">Conoce el origen, significado y los elementos visuales que definen nuestro compromiso con la salud salvadoreña.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="identity-card" id="brand-identity-card">
+            <div class="row align-items-center">
+              <div class="col-md-4 text-center mb-4 mb-md-0">
+                <img src="img/logo.png" alt="Smart Vita Logotipo" class="img-fluid bg-light p-4 rounded-4 shadow-sm" style="max-height: 180px;" onerror="this.src='https://placehold.co/180x180/0f9f90/ffffff?text=Smart+Vita'">
+              </div>
+              <div class="col-md-8">
+                <h3 class="mb-3">Significado de Smart Vita</h3>
+                <p class="text-muted mb-4">
+                  El nombre <strong>Smart Vita</strong> combina la inteligencia tecnológica (<em>Smart</em>) y la esencia de la vida y la salud (<em>Vita</em>). El logotipo representa la unión simbiótica entre el bienestar humano (simbolizado por un corazón), la naturaleza y la vida saludable (representada por una hoja verde) y la conectividad tecnológica (representada por una línea de pulso digital).
+                </p>
+                <h5>Paleta de Colores Corporativos</h5>
+                <div class="color-swatch-wrapper">
+                  <div class="color-swatch" style="background-color: #0f9f90;">
+                    Verde Salud<br>#0F9F90
+                  </div>
+                  <div class="color-swatch" style="background-color: #011627;">
+                    Azul Índigo<br>#011627
+                  </div>
+                  <div class="color-swatch" style="background-color: #ff9f1c;">
+                    Naranja Acento<br>#FF9F1C
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h5 class="navbar-brand text-white mb-3">Smart <span>Vita</span></h5>
+          <p class="text-white-50">Promoviendo la salud y el bienestar familiar mediante el uso de tecnologías web interactivas y accesibles.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="fs-5"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="fs-5"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Navegación</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="d-block py-1">Inicio</a></li>
+            <li><a href="servicios.html" class="d-block py-1">Servicios</a></li>
+            <li><a href="detalle.html" class="d-block py-1">Detalle</a></li>
+            <li><a href="ubicacion.html" class="d-block py-1">Ubicación</a></li>
+            <li><a href="contacto.html" class="d-block py-1">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Contacto</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-2"><i class="fa-solid fa-location-dot me-2 text-primary"></i> San Salvador, El Salvador</li>
+            <li class="mb-2"><i class="fa-solid fa-phone me-2 text-primary"></i> +503 2200-0000</li>
+            <li class="mb-2"><i class="fa-solid fa-envelope me-2 text-primary"></i> info@smartvita.gob.sv</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Boletín de Lanzamiento</h5>
+          <p class="text-white-50">Suscríbete para conocer los próximos avances tecnológicos del proyecto.</p>
+          <form class="input-group" id="newsletter-form">
+            <input type="email" class="form-control form-control-custom" placeholder="Tu correo electrónico" aria-label="Email" required>
+            <button class="btn btn-primary-custom" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-white-50">
+        <p class="mb-0">&copy; 2026 Smart Vita. Desarrollado con Bootstrap 5 para el bienestar de la población salvadoreña.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
